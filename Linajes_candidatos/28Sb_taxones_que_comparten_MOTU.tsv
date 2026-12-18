@@ -1,0 +1,13 @@
+metodo	taxon_A	taxon_B	MOTUs_compartidos	secuencias_A_en_ellos	secuencias_B_en_ellos
+bPTP	S. amazonica	S. hardwickei	1	2	2
+bPTP	S. amazonica	S. laeta	1	2	1
+bPTP	S. amazonica	S. leki	1	2	1
+bPTP	S. amazonica	S. morsitans	1	2	5
+bPTP	S. hardwickei	S. laeta	1	2	1
+bPTP	S. hardwickei	S. leki	1	2	1
+bPTP	S. hardwickei	S. morsitans	1	2	5
+bPTP	S. laeta	S. leki	1	1	1
+bPTP	S. laeta	S. morsitans	1	1	5
+bPTP	S. leki	S. morsitans	1	1	5
+ASAP	S. amazonica	S. morsitans	1	2	4
+ASAP	S. dehaani	S. mutilans	1	1	3
