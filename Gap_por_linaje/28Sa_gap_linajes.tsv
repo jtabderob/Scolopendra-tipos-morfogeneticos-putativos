@@ -1,0 +1,9 @@
+linaje	n	intra_max	intra_media	vecino_mas_cercano	dist_vecino	gap	estado	contenido
+L1	46	0.0322	0.0091	L5	0.0320	-0.0002	sin_gap	S. dehaani (33); S. japonica (5); S. dawydoffi (4); S. calcarata (2); S. subspinipes (1); S. cataracta (1)  [bPTP_1|ASAP_1]
+L2	7	0.0212	0.0087	L5	0.0321	0.0109	gap	S. morsitans (7)  [bPTP_3|ASAP_1]
+L3	6	0.0070	0.0054	L6	0.0070	-0.0000	sin_gap	S. pinguis (6)  [bPTP_6|ASAP_1]
+L4	2	0.0105	0.0105	L3	0.1342	0.1237	gap	S. calcarata (2)  [bPTP_5|ASAP_2]
+L5	1	NA	NA	L1	0.0320	NA	singleton	S. polymorpha (1)  [bPTP_2|ASAP_1]
+L6	1	NA	NA	L7	-0.0000	NA	singleton	S. pinguis (1)  [bPTP_7|ASAP_1]
+L7	1	NA	NA	L6	-0.0000	NA	singleton	S. pinguis (1)  [bPTP_8|ASAP_1]
+L8	1	NA	NA	L7	0.0070	NA	singleton	S. pinguis (1)  [bPTP_4|ASAP_1]
