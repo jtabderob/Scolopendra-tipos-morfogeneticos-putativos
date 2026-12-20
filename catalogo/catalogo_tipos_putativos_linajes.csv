@@ -1,0 +1,302 @@
+﻿tipo_ID,marcador,linaje,clase,respaldo,especies,composicion,n,MOTU_bPTP,MOTU_ASAP,intra_max_%,intra_media_%,linaje_vecino,dist_vecino_%,gap_%,estado_gap,accesiones
+COI-L1,COI,L1,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. mutilans; S. subspinipes,S. mutilans (110); S. subspinipes (1),111,bPTP_115,ASAP_81,4.72,1.18,L15,3.75,-0.97,sin gap,"JF700178, JF700179, KT945240, KX525589, KX525590, KX525591, KX525592, KX525593, KX525594, KX525595, KX525596, KX525597, KX525598, KX525599, KX525600, KX525601, KX525602, KX525603, KX525604, KX525605, KX525606, KX525607, KX525608, KX525609, KX525610, KX525611, KX525612, KX525613, KX525614, KX525615, KX525616, KX525617, KX525618, LC504087, LC628858, LC628859, LC628860, LC628861, LC628862, LC628863, LC628874, MG991680, MG991681, MG991682, MG991683, MG991684, MG991685, MG991686, MG991687, MG991688, MG991689, MG991690, MG991691, MG991692, MG991693, MG991694, MG991695, MG991696, MG991697, MG991698, MG991699, MG991700, MG991701, MG991702, MG991703, MG991704, MG991705, MG991706, MG991707, MG991708, MG991709, MG991710, MG991711, MG991712, MG991713, MG991714, MG991715, MG991716, MG991717, MG991718, MG991719, MG991720, MG991721, MG991722, MG991723, MG991724, MG991725, MG991726, MG991727, MG991728, MG991729, MG991730, MG991731, MG991732, MG991733, MG991734, MG991735, MG991736, MG991737, MG991738, MG991739, MG991740, MG991741, MG991742, MN317390, MT093845, MT093846, MT175377, OM791811, OR413629, OR860338"
+COI-L2,COI,L2,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. cingulata,S. cingulata (58),58,bPTP_76,ASAP_2,9.45,5.1,L43,3.83,-5.62,sin gap,"PV065772, PV065773, PV065774, PV065775, PV065776, PV065777, PV065778, PV065779, PV065780, PV065781, PV065782, PV065783, PV065784, PV065785, PV065786, PV065787, PV065788, PV065789, PV065790, PV065791, PV065792, PV065795, PV065799, PV065800, PV065805, PV065806, PV065808, PV065813, PV065814, PV065818, PV065819, PV065820, PV065821, PV065822, PV065823, PV065824, PV065825, PV065826, PV065827, PV065828, PV065829, PV065830, PV065831, PV065832, PV065833, PV065834, PV065835, PV065836, PV065837, PV065839, PV065840, PV065841, PV065842, PV065843, PV065844, PV065846, PV065848, PV065850"
+COI-L3,COI,L3,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (33),33,bPTP_161,ASAP_31,1.41,0.64,L99,3.41,2.0,gap,"AB614400, AB672740, AB672741, KR705679, LC628822, LC628823, LC628824, LC628825, LC628826, LC628827, LC628828, LC628829, LC628830, LC628831, LC628833, LC628834, LC628836, LC628837, LC628840, LC628841, LC628842, LC628843, LC628845, LC628847, LC628848, LC628849, LC628850, LC628852, LC628855, LC628856, LC628872, LC628873, LC628875"
+COI-L4,COI,L4,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (17),17,bPTP_134,ASAP_4,2.98,1.33,L12,5.53,2.55,gap,"PV065793, PV065794, PV065796, PV065797, PV065798, PV065801, PV065802, PV065803, PV065804, PV065807, PV065809, PV065810, PV065811, PV065812, PV065815, PV065816, PV065817"
+COI-L5,COI,L5,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. multidens,S. multidens (13),13,bPTP_73,ASAP_24,4.03,2.4,L25,3.67,-0.35,sin gap,"AB614401, AB614402, AB614403, AB614404, AB614405, AB614515, AB614516, KX525619, KX525620, KX525621, KX525622, MT178752, MW450966"
+COI-L6,COI,L6,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (12),12,bPTP_63,ASAP_7,3.19,0.87,L20,5.1,1.91,gap,"KJ812067, KJ812068, KJ812069, KJ812070, KJ812071, KJ812072, KJ812073, KJ812074, KJ812075, KU497147, MN447232, MN447233"
+COI-L7,COI,L7,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. multidens; S. japonica,S. multidens (9); S. japonica (2),11,bPTP_73,ASAP_22,6.41,3.24,L108,3.17,-3.24,sin gap,"AB672738, OR906060, OR906064, OR906066, OR906067, OR906068, OR906069, PP855996, PX245696, PX245697, PX245706"
+COI-L8,COI,L8,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. morsitans,S. morsitans (11),11,bPTP_67,ASAP_114,2.4,0.74,L91,2.78,0.37,gap,"AB612896, AB612897, AB614397, AB614398, AB672739, LC628869, LC628870, LC628877, MW810062, OR413624, PP862297"
+COI-L9,COI,L9,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dehaani,S. dehaani (10),10,bPTP_110,ASAP_69,2.68,1.23,L27,5.62,2.93,gap,"KX525626, KX525627, KX525630, KY947341, OR413628, OR906048, OR906049, OR906050, OR906051, OR906053"
+COI-L10,COI,L10,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. morsitans,S. morsitans (9),9,bPTP_145,ASAP_111,2.97,1.14,L52,4.06,1.09,gap,"KR705660, KR705662, KR705663, KR705664, KR705666, ON923747, PX245689, PX245690, PX245691"
+COI-L11,COI,L11,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. mojiangica; S. japonica,S. mojiangica (8); S. japonica (1),9,bPTP_42,ASAP_46,0.16,0.04,L122,13.14,12.97,gap,"KX525636, KX525637, KX525638, KX525639, KX525640, KX525641, KX525642, KX525643, OR413626"
+COI-L12,COI,L12,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (9),9,bPTP_135,ASAP_8,4.77,2.58,L20,5.35,0.58,gap,"JN688399, JN688401, JN688413, JN688420, JN688427, JN688435, KJ812080, KJ812081, KJ812082"
+COI-L13,COI,L13,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (7),7,bPTP_76,ASAP_1,4.87,3.51,L2,5.33,0.46,gap,"PV065845, PV065847, PV065849, PV065851, PV065852, PV065853, PV065854"
+COI-L14,COI,L14,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. subspinipes,S. subspinipes (6),6,bPTP_105,ASAP_76,1.23,0.45,L37,8.19,6.95,gap,"HQ402554, KX054729, KX054730, KX054731, LC628857, OM365874"
+COI-L15,COI,L15,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. mutilans,S. mutilans (6),6,bPTP_115,ASAP_82,1.95,1.17,L1,3.75,1.8,gap,"KF676526, LC628864, LC628865, LC628866, LC628867, LC628868"
+COI-L16,COI,L16,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dehaani,S. dehaani (6),6,bPTP_159,ASAP_73,3.51,2.52,L151,5.43,1.92,gap,"KR705630, KR705632, KR705656, KR705657, KR705658, KR705689"
+COI-L17,COI,L17,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. cingulata,S. cingulata (5),5,bPTP_78,ASAP_5,3.48,2.19,L20,3.48,0.0,sin gap,"PV065764, PV065768, PV065769, PV065770, PV065771"
+COI-L18,COI,L18,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. dehaani,S. dehaani (5),5,bPTP_109,ASAP_64,4.74,2.94,L136,3.5,-1.24,sin gap,"KR705682, KR705683, KR705686, MT178750, MT178751"
+COI-L19,COI,L19,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (5),5,bPTP_96,ASAP_14,2.64,1.4,L30,3.57,0.94,gap,"JN688396, JN688398, JN688418, JN688436, JN688437"
+COI-L20,COI,L20,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. cingulata,S. cingulata (4),4,bPTP_78,ASAP_6,5.56,3.81,L17,3.48,-2.08,sin gap,"PV065763, PV065765, PV065766, PV065767"
+COI-L21,COI,L21,Linaje único de la especie,fuerte (n ≥ 2 y con gap),S. paradoxa,S. paradoxa (4),4,bPTP_15,ASAP_106,0.98,0.49,L9,14.94,13.96,gap,"KY888684, KY888685, KY888686, MH087425"
+COI-L22,COI,L22,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. multidens,S. multidens (4),4,bPTP_73,ASAP_25,3.03,2.12,L7,4.79,1.76,gap,"OR906061, OR906062, OR906063, OR906065"
+COI-L23,COI,L23,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. calcarata,S. calcarata (4),4,bPTP_66,ASAP_59,2.34,1.25,L82,8.92,6.59,gap,"OR906037, OR906039, OR906040, OR906041"
+COI-L24,COI,L24,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. hainanum,S. hainanum (4),4,bPTP_94,ASAP_51,0.49,0.24,L47,9.51,9.02,gap,"MT178758, MT178759, MT178760, MZ569035"
+COI-L25,COI,L25,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. multidens,S. multidens (3),3,bPTP_73,ASAP_23,1.31,0.87,L5,3.67,2.36,gap,"KX525623, KX525624, MT178754"
+COI-L26,COI,L26,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. subspinipes,S. subspinipes (3),3,bPTP_124,ASAP_88,0.98,0.65,L116,3.5,2.51,gap,"AB612267, AB612268, AB612889"
+COI-L27,COI,L27,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dehaani,S. dehaani (3),3,bPTP_109,ASAP_66,3.18,3.06,L18,3.68,0.51,gap,"KX525625, KX525628, KX525629"
+COI-L28,COI,L28,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. dehaani,S. dehaani (3),3,bPTP_106,ASAP_71,4.02,2.88,L40,3.5,-0.52,sin gap,"KR705639, KR705668, KR705669"
+COI-L29,COI,L29,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (3),3,bPTP_62,ASAP_13,1.39,1.15,L6,6.47,5.09,gap,"KJ812077, KJ812078, KJ812079"
+COI-L30,COI,L30,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (3),3,bPTP_96,ASAP_15,0.65,0.44,L19,3.57,2.92,gap,"JN688402, JN688403, JN688404"
+COI-L31,COI,L31,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. subspinipes; S. dehaani,S. subspinipes (1); S. dehaani (1),2,bPTP_22,ASAP_49,2.08,2.08,L47,8.36,6.28,gap,"AB614517, PX245705"
+COI-L32,COI,L32,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. pinguis,S. pinguis (2),2,bPTP_33,ASAP_160,1.91,1.91,L45,15.92,14.01,gap,"OR906072, PX245702"
+COI-L33,COI,L33,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (2),2,bPTP_71,ASAP_26,1.21,1.21,L7,7.94,6.73,gap,"PX245698, PX245699"
+COI-L34,COI,L34,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cataracta,S. cataracta (2),2,bPTP_59,ASAP_55,0.16,0.16,L65,11.51,11.34,gap,"MT178763, PP856000"
+COI-L35,COI,L35,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. pinguis,S. pinguis (2),2,bPTP_12,ASAP_145,0.0,0.0,L145,17.36,17.36,gap,"OR906070, OR906071"
+COI-L36,COI,L36,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (2),2,bPTP_126,ASAP_36,0.7,0.7,L96,5.16,4.46,gap,"LC628838, LC628839"
+COI-L37,COI,L37,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. subspinipes,S. subspinipes (2),2,bPTP_104,ASAP_77,1.07,1.07,L14,8.19,7.12,gap,"LC504088, LC504089"
+COI-L38,COI,L38,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (2),2,bPTP_38,ASAP_94,0.0,0.0,L12,13.64,13.64,gap,"KR705674, KR705675"
+COI-L39,COI,L39,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. morsitans,S. morsitans (2),2,bPTP_68,ASAP_115,2.43,2.43,L91,9.7,7.27,gap,"KP292817, KR705665"
+COI-L40,COI,L40,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dehaani,S. dehaani (2),2,bPTP_106,ASAP_72,3.34,3.34,L28,3.5,0.16,gap,"KR705638, KR705640"
+COI-L41,COI,L41,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (2),2,bPTP_64,ASAP_16,1.5,1.5,L155,8.1,6.59,gap,"JN688411, JN688431"
+COI-L42,COI,L42,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (2),2,bPTP_141,ASAP_12,2.62,2.62,L155,3.51,0.89,gap,"JN688412, JN688417"
+COI-L43,COI,L43,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_76,ASAP_3,,,L2,3.83,,singleton,PV065838
+COI-L44,COI,L44,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_131,ASAP_47,,,L77,6.83,,singleton,PX245709
+COI-L45,COI,L45,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_151,ASAP_159,,,L46,0.0,,singleton,PX245708
+COI-L46,COI,L46,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_152,ASAP_159,,,L45,0.0,,singleton,PX245707
+COI-L47,COI,L47,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_24,ASAP_50,,,L31,8.36,,singleton,PX245704
+COI-L48,COI,L48,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_11,ASAP_139,,,L84,13.33,,singleton,PX245703
+COI-L49,COI,L49,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_108,ASAP_61,,,L50,3.69,,singleton,PX245701
+COI-L50,COI,L50,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_107,ASAP_62,,,L49,3.69,,singleton,PX245700
+COI-L51,COI,L51,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_91,ASAP_53,,,L85,8.55,,singleton,PX245694
+COI-L52,COI,L52,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_81,ASAP_110,,,L10,4.06,,singleton,PX245693
+COI-L53,COI,L53,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_82,ASAP_113,,,L52,7.61,,singleton,PX245692
+COI-L54,COI,L54,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_80,ASAP_96,,,L102,12.23,,singleton,PP816935
+COI-L55,COI,L55,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. hainanum,S. hainanum (1),1,bPTP_28,ASAP_109,,,L27,15.75,,singleton,OR413630
+COI-L56,COI,L56,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_117,ASAP_101,,,L119,7.82,,singleton,OR413627
+COI-L57,COI,L57,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mazbii,S. mazbii (1),1,bPTP_149,ASAP_162,,,L58,0.0,,singleton,OR413625
+COI-L58,COI,L58,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mazbii,S. mazbii (1),1,bPTP_150,ASAP_162,,,L57,0.0,,singleton,PP855999
+COI-L59,COI,L59,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_20,ASAP_163,,,L35,19.74,,singleton,PP855998
+COI-L60,COI,L60,Linaje único de la especie,insuficiente (n = 1),S. alcyona,S. alcyona (1),1,bPTP_34,ASAP_95,,,L19,13.79,,singleton,PP855997
+COI-L61,COI,L61,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mazbii,S. mazbii (1),1,bPTP_16,ASAP_165,,,L2,19.98,,singleton,PP862296
+COI-L62,COI,L62,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_79,ASAP_97,,,L102,11.93,,singleton,PP862295
+COI-L63,COI,L63,Linaje único de la especie,insuficiente (n = 1),S. heros,S. heros (1),1,bPTP_9,ASAP_144,,,L167,16.83,,singleton,PP862294
+COI-L64,COI,L64,Linaje único de la especie,insuficiente (n = 1),S. gigantea,S. gigantea (1),1,bPTP_7,ASAP_157,,,L90,18.42,,singleton,PP862293
+COI-L65,COI,L65,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_114,ASAP_56,,,L82,7.44,,singleton,PP862292
+COI-L66,COI,L66,Linaje único de la especie,insuficiente (n = 1),S. angulata,S. angulata (1),1,bPTP_5,ASAP_129,,,L130,16.3,,singleton,PP862291
+COI-L67,COI,L67,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. alternans,S. alternans (1),1,bPTP_83,ASAP_137,,,L165,10.36,,singleton,PP862290
+COI-L68,COI,L68,Linaje único de la especie,insuficiente (n = 1),S. subcrustalis,S. subcrustalis (1),1,bPTP_30,ASAP_152,,,L157,16.66,,singleton,KY888683
+COI-L69,COI,L69,Linaje único de la especie,insuficiente (n = 1),S. spinosissima,S. spinosissima (1),1,bPTP_13,ASAP_108,,,L105,15.34,,singleton,KY888682
+COI-L70,COI,L70,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_101,ASAP_75,,,L109,9.28,,singleton,OQ708741
+COI-L71,COI,L71,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. negrocapitis,S. negrocapitis (1),1,bPTP_37,ASAP_28,,,L97,11.55,,singleton,OR906074
+COI-L72,COI,L72,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. hainanum,S. hainanum (1),1,bPTP_93,ASAP_52,,,L24,9.85,,singleton,OR906073
+COI-L73,COI,L73,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_146,ASAP_112,,,L10,4.44,,singleton,OR906059
+COI-L74,COI,L74,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_54,ASAP_29,,,L122,11.33,,singleton,OR906058
+COI-L75,COI,L75,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_3,ASAP_45,,,L97,11.5,,singleton,OR906057
+COI-L76,COI,L76,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_75,ASAP_20,,,L158,7.49,,singleton,OR906055
+COI-L77,COI,L77,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. hainanum,S. hainanum (1),1,bPTP_132,ASAP_48,,,L44,6.83,,singleton,OR906054
+COI-L78,COI,L78,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_23,ASAP_104,,,L31,14.6,,singleton,OR906052
+COI-L79,COI,L79,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_109,ASAP_63,,,L18,4.44,,singleton,OR906047
+COI-L80,COI,L80,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_14,ASAP_158,,,L36,18.53,,singleton,OR906044
+COI-L81,COI,L81,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_65,ASAP_60,,,L23,11.62,,singleton,OR906043
+COI-L82,COI,L82,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_60,ASAP_57,,,L65,7.44,,singleton,OR906042
+COI-L83,COI,L83,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_19,ASAP_105,,,L50,14.83,,singleton,OR906036
+COI-L84,COI,L84,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_26,ASAP_140,,,L48,13.33,,singleton,OR906035
+COI-L85,COI,L85,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_92,ASAP_54,,,L51,8.55,,singleton,OR906034
+COI-L86,COI,L86,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_21,ASAP_147,,,L87,17.76,,singleton,OR548114
+COI-L87,COI,L87,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_157,ASAP_148,,,L88,3.23,,singleton,OR548113
+COI-L88,COI,L88,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_158,ASAP_148,,,L87,3.23,,singleton,OR548112
+COI-L89,COI,L89,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_100,ASAP_30,,,L122,8.58,,singleton,ON468509
+COI-L90,COI,L90,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. polymorpha,S. polymorpha (1),1,bPTP_119,ASAP_124,,,L162,6.06,,singleton,OM363883
+COI-L91,COI,L91,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_69,ASAP_114,,,L8,2.78,,singleton,LC628876
+COI-L92,COI,L92,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mutilans,S. mutilans (1),1,bPTP_29,ASAP_103,,,L161,14.0,,singleton,LC628871
+COI-L93,COI,L93,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_98,ASAP_42,,,L94,8.87,,singleton,LC628854
+COI-L94,COI,L94,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_99,ASAP_43,,,L93,8.87,,singleton,LC628853
+COI-L95,COI,L95,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_55,ASAP_33,,,L3,8.04,,singleton,LC628851
+COI-L96,COI,L96,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_125,ASAP_34,,,L97,4.85,,singleton,LC628846
+COI-L97,COI,L97,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_58,ASAP_35,,,L96,4.85,,singleton,LC628844
+COI-L98,COI,L98,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_97,ASAP_40,,,L122,8.06,,singleton,LC628835
+COI-L99,COI,L99,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_162,ASAP_32,,,L3,3.41,,singleton,LC628832
+COI-L100,COI,L100,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_10,ASAP_164,,,L9,19.41,,singleton,MN642577
+COI-L101,COI,L101,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_112,ASAP_98,,,L102,10.59,,singleton,MT178765
+COI-L102,COI,L102,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_113,ASAP_99,,,L101,10.59,,singleton,MT178764
+COI-L103,COI,L103,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_147,ASAP_58,,,L104,0.0,,singleton,MT178762
+COI-L104,COI,L104,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_148,ASAP_58,,,L103,0.0,,singleton,MT178761
+COI-L105,COI,L105,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_43,ASAP_44,,,L36,10.43,,singleton,MT178757
+COI-L106,COI,L106,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_56,ASAP_41,,,L122,8.17,,singleton,MT178756
+COI-L107,COI,L107,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_85,ASAP_100,,,L101,12.89,,singleton,MT178755
+COI-L108,COI,L108,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. multidens,S. multidens (1),1,bPTP_72,ASAP_22,,,L7,3.17,,singleton,MT178753
+COI-L109,COI,L109,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_103,ASAP_78,,,L148,8.52,,singleton,MT178749
+COI-L110,COI,L110,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_116,ASAP_89,,,L116,6.45,,singleton,AB672737
+COI-L111,COI,L111,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_115,ASAP_83,,,L1,3.85,,singleton,AB612895
+COI-L112,COI,L112,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_86,ASAP_90,,,L116,6.61,,singleton,AB612894
+COI-L113,COI,L113,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_87,ASAP_84,,,L114,5.73,,singleton,AB612893
+COI-L114,COI,L114,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_138,ASAP_85,,,L161,3.33,,singleton,AB612892
+COI-L115,COI,L115,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_111,ASAP_86,,,L116,6.11,,singleton,AB612891
+COI-L116,COI,L116,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_123,ASAP_87,,,L26,3.5,,singleton,AB612890
+COI-L117,COI,L117,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. hardwickei,S. hardwickei (1),1,bPTP_155,ASAP_122,,,L164,4.94,,singleton,MK273231
+COI-L118,COI,L118,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_106,ASAP_70,,,L28,4.37,,singleton,MF983674
+COI-L119,COI,L119,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_118,ASAP_102,,,L56,7.82,,singleton,KX525647
+COI-L120,COI,L120,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. negrocapitis,S. negrocapitis (1),1,bPTP_127,ASAP_37,,,L121,4.53,,singleton,KX525646
+COI-L121,COI,L121,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. negrocapitis,S. negrocapitis (1),1,bPTP_128,ASAP_38,,,L120,4.53,,singleton,KX525645
+COI-L122,COI,L122,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. negrocapitis,S. negrocapitis (1),1,bPTP_57,ASAP_39,,,L96,6.22,,singleton,KX525644
+COI-L123,COI,L123,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_44,ASAP_117,,,L124,13.19,,singleton,JN004012
+COI-L124,COI,L124,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_45,ASAP_118,,,L91,13.13,,singleton,JN004011
+COI-L125,COI,L125,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_39,ASAP_121,,,L123,15.27,,singleton,JN004010
+COI-L126,COI,L126,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_136,ASAP_127,,,L127,5.13,,singleton,JN004009
+COI-L127,COI,L127,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_137,ASAP_128,,,L126,5.13,,singleton,JN004008
+COI-L128,COI,L128,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_40,ASAP_119,,,L10,13.71,,singleton,JN004007
+COI-L129,COI,L129,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_41,ASAP_120,,,L128,14.46,,singleton,JN004006
+COI-L130,COI,L130,Linaje único de la especie,insuficiente (n = 1),S. viridis,S. viridis (1),1,bPTP_25,ASAP_126,,,L162,14.71,,singleton,DQ201431
+COI-L131,COI,L131,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_48,ASAP_149,,,L132,9.65,,singleton,KU512631
+COI-L132,COI,L132,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_50,ASAP_150,,,L131,9.65,,singleton,KU512630
+COI-L133,COI,L133,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_61,ASAP_19,,,L172,10.4,,singleton,HM453310
+COI-L134,COI,L134,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_144,ASAP_27,,,L149,3.17,,singleton,KR705680
+COI-L135,COI,L135,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_109,ASAP_68,,,L18,4.54,,singleton,KR705676
+COI-L136,COI,L136,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_109,ASAP_65,,,L18,3.5,,singleton,KR705673
+COI-L137,COI,L137,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_70,ASAP_116,,,L91,11.04,,singleton,KR705661
+COI-L138,COI,L138,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_109,ASAP_67,,,L18,4.03,,singleton,KR705655
+COI-L139,COI,L139,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_49,ASAP_151,,,L131,12.69,,singleton,KR705650
+COI-L140,COI,L140,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_35,ASAP_131,,,L145,13.87,,singleton,KR705649
+COI-L141,COI,L141,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_51,ASAP_142,,,L144,13.7,,singleton,KR705648
+COI-L142,COI,L142,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_46,ASAP_132,,,L145,11.77,,singleton,KR705647
+COI-L143,COI,L143,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_36,ASAP_134,,,L140,14.9,,singleton,KR705646
+COI-L144,COI,L144,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_52,ASAP_143,,,L141,13.7,,singleton,KR705645
+COI-L145,COI,L145,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_47,ASAP_133,,,L142,11.77,,singleton,KR705644
+COI-L146,COI,L146,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_88,ASAP_135,,,L147,13.27,,singleton,KR705643
+COI-L147,COI,L147,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_89,ASAP_136,,,L146,13.27,,singleton,KR705642
+COI-L148,COI,L148,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_102,ASAP_79,,,L109,8.52,,singleton,KR705636
+COI-L149,COI,L149,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_153,ASAP_27,,,L150,0.0,,singleton,KR705635
+COI-L150,COI,L150,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_154,ASAP_27,,,L149,0.0,,singleton,KR705634
+COI-L151,COI,L151,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_160,ASAP_74,,,L16,5.43,,singleton,KR705631
+COI-L152,COI,L152,Linaje único de la especie,insuficiente (n = 1),S. oraniensis,S. oraniensis (1),1,bPTP_17,ASAP_146,,,L5,17.46,,singleton,KJ812088
+COI-L153,COI,L153,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_77,ASAP_18,,,L12,10.23,,singleton,KJ812087
+COI-L154,COI,L154,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_133,ASAP_11,,,L155,3.33,,singleton,KJ812085
+COI-L155,COI,L155,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_140,ASAP_11,,,L154,3.33,,singleton,KJ812084
+COI-L156,COI,L156,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_4,ASAP_107,,,L9,14.9,,singleton,HQ402553
+COI-L157,COI,L157,Linaje único de la especie,insuficiente (n = 1),S. laeta,S. laeta (1),1,bPTP_31,ASAP_153,,,L68,16.66,,singleton,KF676541
+COI-L158,COI,L158,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. multidens,S. multidens (1),1,bPTP_74,ASAP_21,,,L76,7.49,,singleton,KF676540
+COI-L159,COI,L159,Linaje único de la especie,insuficiente (n = 1),S. valida,S. valida (1),1,bPTP_8,ASAP_130,,,L130,16.52,,singleton,KF676529
+COI-L160,COI,L160,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_53,ASAP_80,,,L50,12.26,,singleton,KF676528
+COI-L161,COI,L161,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mutilans,S. mutilans (1),1,bPTP_139,ASAP_85,,,L114,3.33,,singleton,KF676527
+COI-L162,COI,L162,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. polymorpha,S. polymorpha (1),1,bPTP_120,ASAP_125,,,L90,6.06,,singleton,KF676525
+COI-L163,COI,L163,Linaje único de la especie,insuficiente (n = 1),S. leki,S. leki (1),1,bPTP_32,ASAP_161,,,L21,19.22,,singleton,KF676524
+COI-L164,COI,L164,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. hardwickei,S. hardwickei (1),1,bPTP_156,ASAP_123,,,L117,4.94,,singleton,KF676523
+COI-L165,COI,L165,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. alternans,S. alternans (1),1,bPTP_84,ASAP_138,,,L67,10.36,,singleton,KF676521
+COI-L166,COI,L166,Linaje único de la especie,insuficiente (n = 1),S. afer,S. afer (1),1,bPTP_6,ASAP_166,,,L66,24.53,,singleton,KF676520
+COI-L167,COI,L167,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_95,ASAP_91,,,L175,3.67,,singleton,AB675588
+COI-L168,COI,L168,Linaje único de la especie,insuficiente (n = 1),S. canidens,S. canidens (1),1,bPTP_18,ASAP_154,,,L51,18.35,,singleton,JN688442
+COI-L169,COI,L169,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cretica,S. cretica (1),1,bPTP_142,ASAP_155,,,L170,4.57,,singleton,JN688440
+COI-L170,COI,L170,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cretica,S. cretica (1),1,bPTP_143,ASAP_156,,,L169,4.57,,singleton,JN688439
+COI-L171,COI,L171,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_121,ASAP_10,,,L12,5.73,,singleton,JN688434
+COI-L172,COI,L172,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_122,ASAP_9,,,L20,5.59,,singleton,JN688429
+COI-L173,COI,L173,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_90,ASAP_17,,,L20,8.99,,singleton,JN688428
+COI-L174,COI,L174,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_129,ASAP_93,,,L167,6.81,,singleton,AB612266
+COI-L175,COI,L175,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_130,ASAP_92,,,L167,3.67,,singleton,AB612265
+COI-L176,COI,L176,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_27,ASAP_141,,,L84,13.4,,singleton,AB614399
+16S-L1,16S,L1,Linaje único de la especie,fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (61),61,bPTP_47,,6.18,2.81,L18,6.19,0.01,gap,"HM453220, JN688348, JN688349, JN688350, JN688351, JN688352, JN688353, JN688354, JN688355, JN688356, JN688357, JN688358, JN688359, JN688360, JN688361, JN688362, JN688363, JN688364, JN688365, JN688366, JN688367, JN688368, JN688369, JN688370, JN688371, JN688372, JN688373, JN688374, JN688375, JN688376, JN688377, JN688379, JN688381, JN688382, JN688383, JN688385, JN688387, JN688388, JN688389, JN688390, JN688391, KJ812046, KJ812047, KJ812048, KJ812049, KJ812050, KJ812051, KJ812052, KJ812053, KJ812054, KJ812055, KJ812056, KJ812057, KJ812058, KJ812059, KJ812060, KJ812061, KJ812062, KJ812063, KJ812064, KJ812065"
+16S-L2,16S,L2,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. multidens; S. japonica; S. dawydoffi; S. cataracta,S. multidens (9); S. japonica (7); S. dawydoffi (5); S. cataracta (2),23,bPTP_69,,8.01,3.2,L16,6.5,-1.52,sin gap,"KF676485, MT175966, MT175967, MT175968, PP855996, PX277921, PX277928, PX277944, PX277945, PX277946, PX277947, PX277948, PX277961, PX277963, PX277967, PX277968, PX277969, PX277970, PX277973, PX277978, PX277979, PX277980, PX277981"
+16S-L3,16S,L3,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. cataracta; S. subspinipes,S. cataracta (16); S. subspinipes (1),17,bPTP_87,,6.13,3.99,L59,6.03,-0.1,sin gap,"MT175975, MT175976, MT175977, PP856000, PP862292, PX277915, PX277916, PX277918, PX277920, PX277922, PX277923, PX277924, PX277925, PX277926, PX277927, PX277931, PX277983"
+16S-L4,16S,L4,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. mutilans,S. mutilans (13),13,bPTP_72,,5.07,2.27,L14,6.36,1.29,gap,"LC628684, LC628689, LC628692, LC628699, LC628701, LC628702, LC628705, LC628722, LC628723, MN317390, MT084409, MT175377, OR860338"
+16S-L5,16S,L5,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. japonica,S. japonica (13),13,bPTP_61,,6.15,3.55,L6,2.24,-3.91,sin gap,"LC628691, LC628693, LC628695, LC628697, LC628698, LC628703, LC628704, LC628711, LC628713, LC628714, LC628715, LC628716, MT175970"
+16S-L6,16S,L6,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (12),12,bPTP_59,,1.81,0.67,L5,2.24,0.43,gap,"KR705617, LC628685, LC628686, LC628687, LC628688, LC628690, LC628700, LC628712, LC628717, LC628718, LC628719, LC628720"
+16S-L7,16S,L7,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. subspinipes; S. hainanum,S. subspinipes (7); S. hainanum (4),11,bPTP_20,,7.22,4.31,L21,4.3,-2.92,sin gap,"MT175972, MT175973, MT175974, MZ569035, PX277984, PX277985, PX277986, PX277987, PX277988, PX277989, PX277990"
+16S-L8,16S,L8,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. dehaani; S. japonica,S. dehaani (9); S. japonica (2),11,bPTP_33,,6.22,3.4,L10,2.99,-3.22,sin gap,"KY947341, MT175964, MT175965, PX277937, PX277938, PX277939, PX277940, PX277941, PX277942, PX277976, PX277977"
+16S-L9,16S,L9,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dehaani,S. dehaani (10),10,bPTP_76,,2.49,1.35,L68,3.49,1.0,gap,"KR705567, KR705568, KR705569, KR705570, KR705594, KR705595, KR705596, KR705597, KR705626, KR705627"
+16S-L10,16S,L10,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. dehaani,S. dehaani (10),10,bPTP_41,,4.3,2.26,L68,1.73,-2.57,sin gap,"KR705589, KR705591, KR705593, KR705611, KR705614, KR705615, KR705616, KR705620, KR705621, KR705624"
+16S-L11,16S,L11,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. morsitans,S. morsitans (9),9,bPTP_67,,3.3,2.0,L15,6.24,2.94,gap,"KR705598, KR705600, KR705601, KR705602, KR705604, PX277956, PX277958, PX277959, PX277960"
+16S-L12,16S,L12,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. dehaani,S. dehaani (9),9,bPTP_86,,4.02,2.16,L68,2.23,-1.79,sin gap,"KR705566, KR705575, KR705576, KR705577, KR705578, KR705579, KR705605, KR705606, KR705607"
+16S-L13,16S,L13,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. morsitans,S. morsitans (7),7,bPTP_48,,5.39,2.77,L67,6.1,0.71,gap,"KP292816, KR705603, LC628707, LC628709, LC628721, MW810062, PP862297"
+16S-L14,16S,L14,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. mutilans; S. subspinipes,S. mutilans (4); S. subspinipes (3),7,bPTP_73,,3.25,1.98,L4,6.36,3.11,gap,"LC504077, LC504078, LC504082, LC628694, LC628696, LC628708, LC628710"
+16S-L15,16S,L15,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. morsitans; S. japonica; S. calcarata,S. morsitans (2); S. japonica (1); S. calcarata (1),4,bPTP_66,,2.49,1.8,L11,6.24,3.75,gap,"PX277936, PX277955, PX277957, PX277962"
+16S-L16,16S,L16,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. dawydoffi,S. dawydoffi (4),4,bPTP_90,,2.07,1.03,L40,3.39,1.32,gap,"KR705572, KR705573, KR705592, KR705618"
+16S-L17,16S,L17,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (3),3,bPTP_79,,2.88,1.92,L18,3.69,0.81,gap,"KR705608, KR705609, PX277974"
+16S-L18,16S,L18,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. japonica,S. japonica (3),3,bPTP_34,,0.99,0.66,L17,3.69,2.7,gap,"PX277964, PX277965, PX277966"
+16S-L19,16S,L19,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. calcarata,S. calcarata (3),3,bPTP_27,,3.02,2.76,L74,11.66,8.63,gap,"PX277932, PX277933, PX277934"
+16S-L20,16S,L20,Linaje único de la especie,fuerte (n ≥ 2 y con gap),S. hardwickei,S. hardwickei (3),3,bPTP_15,,1.84,1.22,L3,12.31,10.47,gap,"KF676482, MK273341, MK273356"
+16S-L21,16S,L21,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. subspinipes; S. dehaani,S. subspinipes (1); S. dehaani (1),2,bPTP_18,,0.99,0.99,L7,4.3,3.31,gap,"PX277943, PX277982"
+16S-L22,16S,L22,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cataracta,S. cataracta (2),2,bPTP_37,,0.98,0.98,L43,8.03,7.05,gap,"PX277929, PX277930"
+16S-L23,16S,L23,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. lufengia,S. lufengia (2),2,bPTP_64,,0.99,0.99,L54,4.81,3.82,gap,"MT175978, PP862295"
+16S-L24,16S,L24,Tipo putativo (una de varias líneas de la especie),"débil (n ≥ 2, sin gap)",S. subspinipes,S. subspinipes (2),2,bPTP_83,,0.0,0.0,L58,0.0,0.0,sin gap,"LC504079, LC628706"
+16S-L25,16S,L25,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. subspinipes; S. mutilans,S. subspinipes (1); S. mutilans (1),2,bPTP_19,,0.49,0.49,L14,10.81,10.32,gap,"MN642577, MT084408"
+16S-L26,16S,L26,Linaje único de la especie,fuerte (n ≥ 2 y con gap),S. cretica,S. cretica (2),2,bPTP_32,,2.26,2.26,L91,10.83,8.57,gap,"JN688392, JN688393"
+16S-L27,16S,L27,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cf_morsitans,S. cf_morsitans (2),2,bPTP_52,,1.99,1.99,L11,8.45,6.46,gap,"JN003897, JN003898"
+16S-L28,16S,L28,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_25,,,,L31,12.23,,singleton,PX277994
+16S-L29,16S,L29,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_22,,,,L35,9.27,,singleton,PX277993
+16S-L30,16S,L30,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_17,,,,L72,14.5,,singleton,PX277992
+16S-L31,16S,L31,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_26,,,,L19,11.73,,singleton,PX277991
+16S-L32,16S,L32,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_58,,,,L6,4.27,,singleton,PX277975
+16S-L33,16S,L33,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_53,,,,L17,4.3,,singleton,PX277972
+16S-L34,16S,L34,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_54,,,,L18,6.49,,singleton,PX277971
+16S-L35,16S,L35,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_97,,,,L36,0.0,,singleton,PX277954
+16S-L36,16S,L36,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_98,,,,L35,0.0,,singleton,PX277953
+16S-L37,16S,L37,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_21,,,,L38,12.43,,singleton,PX277952
+16S-L38,16S,L38,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_95,,,,L39,3.49,,singleton,PX277951
+16S-L39,16S,L39,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. gracillima,S. gracillima (1),1,bPTP_96,,,,L38,3.49,,singleton,PX277950
+16S-L40,16S,L40,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dawydoffi,S. dawydoffi (1),1,bPTP_89,,,,L16,3.39,,singleton,PX277949
+16S-L41,16S,L41,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_5,,,,L12,22.09,,singleton,PX277935
+16S-L42,16S,L42,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_35,,,,L59,7.67,,singleton,PX277919
+16S-L43,16S,L43,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cataracta,S. cataracta (1),1,bPTP_38,,,,L22,8.03,,singleton,PX277917
+16S-L44,16S,L44,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_55,,,,L54,6.38,,singleton,PP816935
+16S-L45,16S,L45,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mazbii,S. mazbii (1),1,bPTP_10,,,,L48,16.44,,singleton,PP855999
+16S-L46,16S,L46,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_12,,,,L72,14.26,,singleton,PP855998
+16S-L47,16S,L47,Linaje único de la especie,insuficiente (n = 1),S. alcyona,S. alcyona (1),1,bPTP_46,,,,L1,6.74,,singleton,PP855997
+16S-L48,16S,L48,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. mazbii,S. mazbii (1),1,bPTP_11,,,,L45,16.44,,singleton,PP862296
+16S-L49,16S,L49,Linaje único de la especie,insuficiente (n = 1),S. heros,S. heros (1),1,bPTP_6,,,,L52,17.99,,singleton,PP862294
+16S-L50,16S,L50,Linaje único de la especie,insuficiente (n = 1),S. gigantea,S. gigantea (1),1,bPTP_16,,,,L88,14.85,,singleton,PP862293
+16S-L51,16S,L51,Linaje único de la especie,insuficiente (n = 1),S. angulata,S. angulata (1),1,bPTP_14,,,,L52,18.58,,singleton,PP862291
+16S-L52,16S,L52,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. alternans,S. alternans (1),1,bPTP_70,,,,L88,4.34,,singleton,PP862290
+16S-L53,16S,L53,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_62,,,,L5,4.06,,singleton,ON468509
+16S-L54,16S,L54,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_65,,,,L23,4.81,,singleton,MT175979
+16S-L55,16S,L55,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_63,,,,L5,6.97,,singleton,MT175971
+16S-L56,16S,L56,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. lufengia,S. lufengia (1),1,bPTP_42,,,,L23,6.41,,singleton,MT175969
+16S-L57,16S,L57,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_68,,,,L80,4.52,,singleton,MT175963
+16S-L58,16S,L58,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_84,,,,L24,0.0,,singleton,LC504080
+16S-L59,16S,L59,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_88,,,,L3,6.03,,singleton,KU512634
+16S-L60,16S,L60,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_36,,,,L61,5.97,,singleton,KU512633
+16S-L61,16S,L61,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. calcarata,S. calcarata (1),1,bPTP_39,,,,L60,5.97,,singleton,KU512632
+16S-L62,16S,L62,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_44,,,,L10,2.48,,singleton,KR705625
+16S-L63,16S,L63,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_45,,,,L62,7.16,,singleton,KR705622
+16S-L64,16S,L64,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_85,,,,L8,3.5,,singleton,KR705619
+16S-L65,16S,L65,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_91,,,,L66,0.0,,singleton,KR705613
+16S-L66,16S,L66,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. japonica,S. japonica (1),1,bPTP_92,,,,L65,0.0,,singleton,KR705612
+16S-L67,16S,L67,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_49,,,,L13,6.1,,singleton,KR705599
+16S-L68,16S,L68,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_43,,,,L10,1.73,,singleton,KR705590
+16S-L69,16S,L69,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_40,,,,L61,8.2,,singleton,KR705588
+16S-L70,16S,L70,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_50,,,,L73,6.78,,singleton,KR705587
+16S-L71,16S,L71,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_77,,,,L74,5.46,,singleton,KR705586
+16S-L72,16S,L72,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_74,,,,L75,5.19,,singleton,KR705585
+16S-L73,16S,L73,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_51,,,,L70,6.78,,singleton,KR705584
+16S-L74,16S,L74,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_78,,,,L71,5.46,,singleton,KR705583
+16S-L75,16S,L75,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_75,,,,L72,5.19,,singleton,KR705582
+16S-L76,16S,L76,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_28,,,,L75,9.14,,singleton,KR705581
+16S-L77,16S,L77,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. pinguis,S. pinguis (1),1,bPTP_29,,,,L76,9.66,,singleton,KR705580
+16S-L78,16S,L78,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_60,,,,L80,4.91,,singleton,KR705574
+16S-L79,16S,L79,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. oraniensis,S. oraniensis (1),1,bPTP_23,,,,L84,14.48,,singleton,KJ812066
+16S-L80,16S,L80,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_80,,,,L24,0.0,,singleton,HQ402502
+16S-L81,16S,L81,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_7,,,,L8,15.02,,singleton,HQ402501
+16S-L82,16S,L82,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_31,,,,L3,10.59,,singleton,KF676488
+16S-L83,16S,L83,Linaje único de la especie,insuficiente (n = 1),S. polymorpha,S. polymorpha (1),1,bPTP_3,,,,L51,19.36,,singleton,KF676487
+16S-L84,16S,L84,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. oraniensis,S. oraniensis (1),1,bPTP_24,,,,L79,14.48,,singleton,KF676486
+16S-L85,16S,L85,Linaje único de la especie,insuficiente (n = 1),S. leki,S. leki (1),1,bPTP_8,,,,L67,15.3,,singleton,KF676484
+16S-L86,16S,L86,Linaje único de la especie,insuficiente (n = 1),S. laeta,S. laeta (1),1,bPTP_9,,,,L67,16.85,,singleton,KF676483
+16S-L87,16S,L87,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. canidens,S. canidens (1),1,bPTP_13,,,,L26,19.81,,singleton,KF676480
+16S-L88,16S,L88,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. alternans,S. alternans (1),1,bPTP_71,,,,L52,4.34,,singleton,KF676479
+16S-L89,16S,L89,Linaje único de la especie,insuficiente (n = 1),S. afer,S. afer (1),1,bPTP_4,,,,L41,22.87,,singleton,KF676478
+16S-L90,16S,L90,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. canidens,S. canidens (1),1,bPTP_81,,,,L91,0.0,,singleton,JN688395
+16S-L91,16S,L91,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. canidens,S. canidens (1),1,bPTP_82,,,,L90,0.0,,singleton,JN688394
+16S-L92,16S,L92,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_93,,,,L93,0.0,,singleton,JN003901
+16S-L93,16S,L93,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_94,,,,L92,0.0,,singleton,JN003900
+16S-L94,16S,L94,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_30,,,,L11,9.53,,singleton,JN003899
+16S-L95,16S,L95,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_56,,,,L96,7.15,,singleton,JN003896
+16S-L96,16S,L96,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_57,,,,L95,7.15,,singleton,JN003895
+16S-L97,16S,L97,Linaje único de la especie,insuficiente (n = 1),S. viridis,S. viridis (1),1,bPTP_2,,,,L83,19.94,,singleton,DQ201425
+28S-1-L1,28S-1,L1,Linaje compartido entre especies nominales,fuerte (n ≥ 2 y con gap),S. dehaani; S. subspinipes; S. japonica; S. morsitans; S. dawydoffi; S. lufengia; S. cataracta; S. hainanum; S. multidens; S. mutilans; S. calcarata; S. polymorpha,S. dehaani (35); S. subspinipes (8); S. japonica (7); S. morsitans (7); S. dawydoffi (4); S. lufengia (3); S. cataracta (3); S. hainanum (3); S. multidens (3); S. mutilans (3); S. calcarata (1); S. polymorpha (1),78,bPTP_4,ASAP_1,8.74,2.68,L2,9.85,1.11,gap,"DQ666181, EU878291, KR705690, KR705691, KR705692, KR705693, KR705694, KR705696, KR705697, KR705698, KR705699, KR705700, KR705701, KR705702, KR705703, KR705713, KR705714, KR705715, KR705716, KR705717, KR705718, KR705719, KR705720, KR705721, KR705722, KR705723, KR705724, KR705725, KR705726, KR705727, KR705728, KR705729, KR705730, KR705731, KR705732, KR705733, KR705735, KR705736, KR705737, KR705738, KR705739, KR705740, KR705741, KR705742, KR705743, KR705744, KR705745, KR705746, KR705748, KR705749, KR705750, KR705751, KU512637, LC504105, LC504106, LC504107, LC504108, LC504109, LC504111, MT084374, MT084375, MT175724, MT175725, MT175726, MT175727, MT175728, MT175729, MT175730, MT175731, MT175732, MT175733, MT175734, MT175735, MT175736, MT175737, MT175738, MT175739, MT175740"
+28S-1-L2,28S-1,L2,Linaje único de la especie,fuerte (n ≥ 2 y con gap),S. pinguis,S. pinguis (9),9,bPTP_3,ASAP_1,3.08,1.28,L1,9.85,6.77,gap,"KR705704, KR705705, KR705706, KR705707, KR705708, KR705709, KR705710, KR705711, KR705712"
+28S-1-L3,28S-1,L3,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. calcarata,S. calcarata (2),2,bPTP_2,ASAP_1,1.12,1.12,L2,12.67,11.56,gap,"KU512635, KU512636"
+28S-1-L4,28S-1,L4,Linaje único de la especie,insuficiente (n = 1),S. indica,S. indica (1),1,bPTP_1,ASAP_2,,,L1,22.62,,singleton,HM137304
+28S-2-L1,28S-2,L1,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (30),30,bPTP_10,ASAP_1,0.0,0.0,L5,0.33,0.33,gap,"PV065902, PV065903, PV065904, PV065905, PV065906, PV065907, PV065908, PV065909, PV065910, PV065911, PV065912, PV065913, PV065914, PV065915, PV065916, PV065917, PV065918, PV065919, PV065920, PV065921, PV065922, PV065923, PV065924, PV065925, PV065926, PV065927, PV065928, PV065929, PV065932, PV065933"
+28S-2-L2,28S-2,L2,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. mutilans; S. subspinipes; S. mirabilis,S. mutilans (5); S. subspinipes (1); S. mirabilis (1),7,bPTP_8,ASAP_1,7.24,1.77,L8,0.33,-6.9,sin gap,"DQ666181, KF676383, KF676385, KF676386, LC504107, MT084375, OM793121"
+28S-2-L3,28S-2,L3,Linaje compartido entre especies nominales,"débil (n ≥ 2, sin gap)",S. hardwickei; S. viridis; S. polymorpha; S. canidens; S. afer,S. hardwickei (2); S. viridis (2); S. polymorpha (1); S. canidens (1); S. afer (1),7,bPTP_14,ASAP_1,13.58,9.66,L8,3.75,-9.84,sin gap,"DQ201421, DQ222134, KF676378, KF676379, KF676381, KF676384, MK273466"
+28S-2-L4,28S-2,L4,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (3),3,bPTP_11,ASAP_1,0.0,0.0,L24,0.33,0.33,gap,"PV065898, PV065899, PV065901"
+28S-2-L5,28S-2,L5,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cingulata,S. cingulata (2),2,bPTP_19,ASAP_1,0.0,0.0,L1,0.33,0.33,gap,"PV065930, PV065931"
+28S-2-L6,28S-2,L6,Tipo putativo (una de varias líneas de la especie),fuerte (n ≥ 2 y con gap),S. cf_morsitans,S. cf_morsitans (2),2,bPTP_7,ASAP_1,0.0,0.0,L23,0.33,0.33,gap,"JN003951, JN003954"
+28S-2-L7,28S-2,L7,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_20,ASAP_1,,,L5,0.67,,singleton,PV065900
+28S-2-L8,28S-2,L8,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_23,ASAP_1,,,L11,0.0,,singleton,LC504111
+28S-2-L9,28S-2,L9,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_21,ASAP_1,,,L10,0.0,,singleton,LC504109
+28S-2-L10,28S-2,L10,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_18,ASAP_1,,,L9,0.0,,singleton,LC504108
+28S-2-L11,28S-2,L11,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_17,ASAP_1,,,L8,0.0,,singleton,LC504106
+28S-2-L12,28S-2,L12,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_24,ASAP_1,,,L8,0.0,,singleton,LC504105
+28S-2-L13,28S-2,L13,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_14,ASAP_2,,,L7,15.06,,singleton,KF684963
+28S-2-L14,28S-2,L14,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_22,ASAP_1,,,L9,0.0,,singleton,HQ402538
+28S-2-L15,28S-2,L15,Linaje único de la especie,insuficiente (n = 1),S. leki,S. leki (1),1,bPTP_15,ASAP_1,,,L17,3.1,,singleton,KF676402
+28S-2-L16,28S-2,L16,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. subspinipes,S. subspinipes (1),1,bPTP_13,ASAP_1,,,L9,0.33,,singleton,KF676387
+28S-2-L17,28S-2,L17,Linaje único de la especie,insuficiente (n = 1),S. laeta,S. laeta (1),1,bPTP_16,ASAP_1,,,L9,3.09,,singleton,KF676382
+28S-2-L18,28S-2,L18,Linaje único de la especie,insuficiente (n = 1),S. dehaani,S. dehaani (1),1,bPTP_9,ASAP_1,,,L8,0.33,,singleton,KF676380
+28S-2-L19,28S-2,L19,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_5,ASAP_1,,,L21,0.33,,singleton,JN003957
+28S-2-L20,28S-2,L20,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. morsitans,S. morsitans (1),1,bPTP_4,ASAP_1,,,L19,1.01,,singleton,JN003956
+28S-2-L21,28S-2,L21,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_3,ASAP_1,,,L19,0.33,,singleton,JN003955
+28S-2-L22,28S-2,L22,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_2,ASAP_1,,,L21,1.7,,singleton,JN003953
+28S-2-L23,28S-2,L23,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cf_morsitans,S. cf_morsitans (1),1,bPTP_6,ASAP_1,,,L6,0.33,,singleton,JN003952
+28S-2-L24,28S-2,L24,Tipo putativo (una de varias líneas de la especie),insuficiente (n = 1),S. cingulata,S. cingulata (1),1,bPTP_12,ASAP_1,,,L4,0.33,,singleton,AF000782
