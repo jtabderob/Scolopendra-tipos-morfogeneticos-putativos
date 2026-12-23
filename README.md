@@ -12,7 +12,7 @@ Versions: `main` = v4 (GenBank download of 18 December 2026); tag `v0-pipeline-v
 
 | Folder | Content |
 |---|---|
-| `catalogo/` | **Deliverable 1.2.** `catalogo_tipos_putativos.csv/.xlsx`: one row per species; `catalogo_tipos_putativos_linajes.csv`: one row per candidate lineage; `generar_catalogo_tabulador.py`: script that builds the catalogue |
+| `catalogo/` | **Deliverable 1.2.** `catalogo_tipos_putativos.csv/.xlsx`: one row per species; `catalogo_tipos_putativos_linajes.csv`: one row per candidate lineage; `generar_catalogo_tabulador.py`: script that builds the catalogue |`especies_validas_Scolopendra.xlsx`: reference list of valid species (102 from ChiloBase, updated to 2015, plus S. lufengia, S. mojiangica and S. mutilans), with distribution and markers available in GenBank
 | `Linajes_candidatos/` | Status of each species and taxa sharing a MOTU, per marker, at binomial and trinomial level (from the MOTU reconciliation) |
 | `Gap_por_linaje/` | Barcoding gap per lineage and marker (tables and plots) |
 | `Estabilidad/` | Integrative hypothesis with nodal traceability, unstable (rogue) taxa and apparent monophyly of lineages |
