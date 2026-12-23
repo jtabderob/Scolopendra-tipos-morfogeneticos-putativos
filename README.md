@@ -46,8 +46,6 @@ Versions: `main` = v4 (GenBank download of 18 December 2026); tag `v0-pipeline-v
 
 The catalogue lists 301 candidate lineages across markers.
 
-**Pending.** COI lineages depend on bPTP of COI, which is being rerun with 2,000,000 generations (ESS 141 with 500,000). The catalogue will be regenerated when it finishes.
-
 ## License
 
 MIT (see `LICENSE`).
